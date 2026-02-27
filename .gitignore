@@ -1,0 +1,36 @@
+# ==========================
+# General / Root
+# ==========================
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# ==========================
+# Server / Node
+# ==========================
+server/node_modules/
+server/.env
+server/dist/
+
+# ==========================
+# Client / React
+# ==========================
+client/node_modules/
+client/.env
+client/build/
+
+# ==========================
+# Optional AI / Cache / temp
+# ==========================
+*.cache/
+*.temp/
+*.sqlite
+*.db
